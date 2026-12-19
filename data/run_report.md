@@ -1,14 +1,15 @@
-# Run report 2026-12-16
+# Run report 2026-12-19
 
-Finished in 239s. Open roles: **1126** (793 outside the UK, 72 at mid-size companies, 20 July start).
+Finished in 239s. Open roles: **1159** (819 outside the UK, 73 at mid-size companies, 30 July start).
 
-New: 61 · Closed: 49 · Reopened: 11
+New: 96 · Closed: 70 · Reopened: 7
 
 ## Possible outages (roles kept open)
 - ashby:DeepL
 - ashby:Escape
 - ashby:Sonio
 - ashby:almedia
+- ashby:backmarket
 - ashby:docebo
 - ashby:docplanner
 - ashby:reonic
@@ -22,6 +23,7 @@ New: 61 · Closed: 49 · Reopened: 11
 - lever:bloomon
 - lever:eleks
 - lever:equativ
+- lever:rai
 - lever:sonarsource
 - lever:tomtom
 - lever:wingtra-2
@@ -33,6 +35,8 @@ New: 61 · Closed: 49 · Reopened: 11
 - workable:devpro
 - workable:reversinglabs
 - workday:blackline|wd108|blacklinecareers
+- workday:cloudera|wd5|external_career
+- workday:if|wd502|careers
 
 ## Errors
 - `workday:abb|wd3|external_career_page`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/external_career_page/jobs'
@@ -43,6 +47,8 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:ag|wd3|airbus`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/airbus/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+- `workday:amadeus|wd502|jobs`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://amadeus.wd502.myworkdayjobs.com/wday/cxs/amadeus/jobs/jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:myhrabc|wd5|global`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://myhrabc.wd5.myworkdayjobs.com/wday/cxs/myhrabc/global/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:analogdevices|wd1|external`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/external/jobs'
@@ -51,21 +57,13 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:bbh|wd5|bbh`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bbh.wd5.myworkdayjobs.com/wday/cxs/bbh/bbh/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-- `workday:candescent|wd501|hiring`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://candescent.wd501.myworkdayjobs.com/wday/cxs/candescent/hiring/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-- `workday:cerved|wd3|cerved`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cerved.wd3.myworkdayjobs.com/wday/cxs/cerved/cerved/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:cisco|wd5|cisco_careers`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-- `workday:cloudera|wd5|external_career`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cloudera.wd5.myworkdayjobs.com/wday/cxs/cloudera/external_career/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:copeland|wd5|copeland_external_careers_page`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://copeland.wd5.myworkdayjobs.com/wday/cxs/copeland/copeland_external_careers_page/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:cw|wd1|external`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/external/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:dxctechnology|wd1|dxcjobs`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/dxcjobs/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-- `workday:damen|wd3|damen_careers`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://damen.wd3.myworkdayjobs.com/wday/cxs/damen/damen_careers/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:danaher|wd1|danaherjobs`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://danaher.wd1.myworkdayjobs.com/wday/cxs/danaher/danaherjobs/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
@@ -80,8 +78,6 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 - `workday:finastra|wd3|finc`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://finastra.wd3.myworkdayjobs.com/wday/cxs/finastra/finc/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:flextronics|wd1|careers`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/careers/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-- `workday:if|wd502|careers`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://if.wd502.myworkdayjobs.com/wday/cxs/if/careers/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:gehc|wd5|gehc_externalsite`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/gehc_externalsite/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
@@ -133,11 +129,11 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:ppg|wd5|ppg_careers`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ppg.wd5.myworkdayjobs.com/wday/cxs/ppg/ppg_careers/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+- `workday:ptc|wd1|ptc`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/ptc/jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:pvh|wd1|pvh_careers`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pvh.wd1.myworkdayjobs.com/wday/cxs/pvh/pvh_careers/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:pernodricard|wd3|pernod-ricard`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pernodricard.wd3.myworkdayjobs.com/wday/cxs/pernodricard/pernod-ricard/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-- `workday:prysmiangroup|wd3|careers`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://prysmiangroup.wd3.myworkdayjobs.com/wday/cxs/prysmiangroup/careers/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:rabobank|wd3|jobs`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rabobank.wd3.myworkdayjobs.com/wday/cxs/rabobank/jobs/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
@@ -182,8 +178,6 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 - `greenhouse:wongdoody`: ConnectError: [Errno -2] Name or service not known
 - `workday:yokogawa|wd3|yokogawa-career-site`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://yokogawa.wd3.myworkdayjobs.com/wday/cxs/yokogawa/yokogawa-career-site/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-- `workday:zalando|wd3|zalandositewd`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://zalando.wd3.myworkdayjobs.com/wday/cxs/zalando/zalandositewd/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:dentsuaegis|wd3|dan_global`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://dentsuaegis.wd3.myworkdayjobs.com/wday/cxs/dentsuaegis/dan_global/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:flaschenpost|wd103|flaschenpost`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://flaschenpost.wd103.myworkdayjobs.com/wday/cxs/flaschenpost/flaschenpost/jobs'
@@ -193,18 +187,18 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 
 | feed | status | postings | kept | detail errors | seconds |
 |---|---|---:|---:|---:|---:|
-| simplify_intern | ok | 4225 | 100 | 0 | 0.8 |
-| simplify_newgrad | ok | 2836 | 123 | 0 | 1.8 |
-| speedyapply_intern | ok | 578 | 200 | 0 | 1.2 |
-| speedyapply_newgrad | ok | 873 | 224 | 0 | 1.8 |
+| simplify_intern | ok | 4347 | 102 | 0 | 0.8 |
+| simplify_newgrad | ok | 2811 | 127 | 0 | 1.8 |
+| speedyapply_intern | ok | 555 | 204 | 0 | 1.2 |
+| speedyapply_newgrad | ok | 880 | 234 | 0 | 1.9 |
 | earlycareers | ok | 168 | 87 | 0 | 2.6 |
 | manual | ok | 44 | 44 | 0 | 0.0 |
-| arbeitnow | ok | 2704 | 17 | 0 | 5.8 |
+| arbeitnow | ok | 2756 | 45 | 0 | 6.5 |
 | adzuna | skipped | 0 | 0 | 0 | 0.0 |
-| ashby (16/16 companies ok) | ok | 788 | 13 | 0 | 1.6 |
-| greenhouse (20/21 companies ok) | partial | 5485 | 21 | 0 | 38.3 |
-| lever (18/18 companies ok) | ok | 790 | 22 | 0 | 51.4 |
-| smartrecruiters (35/35 companies ok) | ok | 18115 | 276 | 0 | 767.0 |
-| workable (9/9 companies ok) | ok | 780 | 22 | 0 | 0.8 |
-| workday (4/80 companies ok) | partial | 160 | 7 | 1 | 440.4 |
+| ashby (16/16 companies ok) | ok | 776 | 12 | 0 | 2.7 |
+| greenhouse (20/21 companies ok) | partial | 5514 | 23 | 0 | 39.5 |
+| lever (18/18 companies ok) | ok | 745 | 20 | 0 | 27.2 |
+| smartrecruiters (35/35 companies ok) | ok | 18162 | 276 | 0 | 780.5 |
+| workable (9/9 companies ok) | ok | 727 | 20 | 0 | 2.3 |
+| workday (9/80 companies ok) | partial | 378 | 7 | 3 | 461.7 |
 
