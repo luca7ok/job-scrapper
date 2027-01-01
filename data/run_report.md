@@ -1,8 +1,8 @@
-# Run report 2026-12-31
+# Run report 2027-01-01
 
-Finished in 224s. Open roles: **1156** (801 outside the UK, 68 at mid-size companies, 26 July start).
+Finished in 224s. Open roles: **1162** (817 outside the UK, 70 at mid-size companies, 26 July start).
 
-New: 29 · Closed: 23 · Reopened: 4
+New: 44 · Closed: 41 · Reopened: 3
 
 ## Possible outages (roles kept open)
 - ashby:Escape
@@ -44,6 +44,8 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 - `workday:adobe|wd5|external_experienced`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:ag|wd3|airbus`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/airbus/jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+- `workday:amadeus|wd502|jobs`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://amadeus.wd502.myworkdayjobs.com/wday/cxs/amadeus/jobs/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 - `workday:myhrabc|wd5|global`: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://myhrabc.wd5.myworkdayjobs.com/wday/cxs/myhrabc/global/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
@@ -197,18 +199,18 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 
 | feed | status | postings | kept | detail errors | seconds |
 |---|---|---:|---:|---:|---:|
-| simplify_intern | ok | 5074 | 113 | 0 | 1.2 |
-| simplify_newgrad | ok | 3234 | 134 | 0 | 2.5 |
-| speedyapply_intern | ok | 495 | 205 | 0 | 1.2 |
-| speedyapply_newgrad | ok | 824 | 275 | 0 | 1.8 |
+| simplify_intern | ok | 5037 | 112 | 0 | 0.8 |
+| simplify_newgrad | ok | 3217 | 136 | 0 | 1.6 |
+| speedyapply_intern | ok | 502 | 205 | 0 | 1.2 |
+| speedyapply_newgrad | ok | 859 | 300 | 0 | 1.7 |
 | earlycareers | ok | 168 | 87 | 0 | 2.6 |
-| manual | ok | 44 | 44 | 0 | 0.1 |
-| arbeitnow | ok | 2229 | 16 | 0 | 6.5 |
+| manual | ok | 44 | 44 | 0 | 0.0 |
+| arbeitnow | ok | 2216 | 17 | 0 | 5.5 |
 | adzuna | skipped | 0 | 0 | 0 | 0.0 |
-| ashby (16/16 companies ok) | ok | 753 | 13 | 0 | 2.1 |
-| greenhouse (20/21 companies ok) | partial | 5460 | 25 | 0 | 41.9 |
-| lever (18/18 companies ok) | ok | 677 | 19 | 0 | 27.0 |
-| smartrecruiters (35/35 companies ok) | ok | 16870 | 259 | 0 | 693.7 |
-| workable (9/9 companies ok) | ok | 698 | 22 | 0 | 1.6 |
-| workday (3/80 companies ok) | partial | 91 | 5 | 0 | 435.2 |
+| ashby (16/16 companies ok) | ok | 752 | 13 | 0 | 2.0 |
+| greenhouse (20/21 companies ok) | partial | 5465 | 25 | 0 | 41.9 |
+| lever (18/18 companies ok) | ok | 662 | 19 | 0 | 36.4 |
+| smartrecruiters (35/35 companies ok) | ok | 16810 | 260 | 0 | 664.2 |
+| workable (9/9 companies ok) | ok | 710 | 22 | 0 | 2.4 |
+| workday (2/80 companies ok) | partial | 54 | 0 | 0 | 463.8 |
 
